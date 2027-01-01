@@ -6,7 +6,7 @@ require (
 	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/go-co-op/gocron v1.37.0
 	github.com/nathan-osman/go-sunrise v1.1.0
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
